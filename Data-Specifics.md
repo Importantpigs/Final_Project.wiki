@@ -1,0 +1,1 @@
+The data we used for this project can be found in OpenF1, and free to use space in GitHub. This site provides important telemetry variables, such as break, throttle percentage, and speed in km/h. We were also provided with x, y, and z coordinates for where each car is at a certain time. 
