@@ -1,1 +1,1 @@
-Welcome to the Final_Project wiki!
+There are many factors in a Formula One race that dictate who gets pole, who wins, who slides out of a corner on an important lap. 
