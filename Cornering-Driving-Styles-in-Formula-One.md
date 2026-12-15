@@ -1,1 +1,2 @@
-Our project aimed to understand how a drivers approach to
+Our project aimed to understand how a drivers approach to corners in track effect their overall alp time. We wanted to see if we can find data to better support an idea around throttle and breaking around corners, and see if top drivers are able to get more or less out of said corner based on the speed. 
+1. 
