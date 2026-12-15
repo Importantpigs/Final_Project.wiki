@@ -1,1 +1,1 @@
-How what we found can be applied, and what it tells us about a drivers approach to a corner possibly effecting the total lap time
+The K-means clustering was a good model to see how much time each driver spent in each speed range. 
