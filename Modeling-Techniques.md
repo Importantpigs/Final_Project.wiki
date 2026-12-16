@@ -2,4 +2,9 @@ The first modeling technique that we looked at was K-means clustering. For this 
 
 Before we sorted the data points, we found that we needed to normalize the data so that variables with higher scales, like speed, did not completely overshadow variables with smaller scales, like curvature. This was especially important because curvature is one of the more important variables of the four that we wanted to look at. In order to normalize the data, we scaled speed, throttle, and breaking so that each one would have a mean of 0 and a standard deviation of 1. This way, each variable would have a significant enough impact on the Euclidean distance to be best sorted in the clusters. It's also important to note that in this model we did not consider which driver was associated to each data point, so that the function would only consider the driving factors and not who was behind the wheel. Once they were sorted, we added the driver in to better understand the plot. 
 
-multiple linear regression
+
+The second technique we used was multiple linear regression. We wanted to create a model that predicted speed using different driving variables. These variables were Speed, Throttle, Brake, Curvature_smooth, driver_indicator, and Distance. Specifically Speed being the only dependent variable while everything else was independent. Then we had to split the dataset, so I decided to use 70% for the training data and 30% for the testing data. The training data was used to teach the model the relationships of the independent variables and speed while the testing data was used to evaluate how well the model could predict speeds on observations that were not used during training.
+
+After evaluating the model this is how it did. The R-squared value indicates that my selected independent variables explained approximately 72% of the variation in racing speed within the testing dataset. The RMSE indicates that the prediction errors had a root mean squared magnitude of approximately 35.28 speed units.
+
+
